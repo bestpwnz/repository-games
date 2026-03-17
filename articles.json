@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "supersuits-suit-progression",
+    "title": "SuperSuits: designing a progression system where every suit changes how you play",
+    "date": "2025-08-12",
+    "tag": "Design",
+    "excerpt": "SuperSuits is our most ambitious project yet. Here's how we're thinking about a progression system where every suit you unlock fundamentally changes how you play."
+  },
+  {
+    "slug": "lone-ferret-postmortem",
+    "title": "What Hacksaw Ridge taught us about game design — making Lone Ferret's Rescue",
+    "date": "2025-08-05",
+    "tag": "Postmortem",
+    "excerpt": "Lone Ferret's Rescue started with a single question: what if the most interesting part of Hacksaw Ridge was a game mechanic? Here's how the five-day jam went."
+  },
+  {
+    "slug": "lone-ferret-stealth-system",
+    "title": "Building a stealth system for a game jam in 5 days: lessons learned",
+    "date": "2025-07-31",
+    "tag": "Process",
+    "excerpt": "Patrol AI, detection bars, FOV raycasting through walls — here's everything we built and broke in the five days of the jam."
+  },
+  {
+    "slug": "supersuits-announcement",
+    "title": "Announcing SuperSuits — our take on the superhero MMO-lite",
+    "date": "2025-07-15",
+    "tag": "Announcement",
+    "excerpt": "We're making a superhero game on Roblox. Near-future city, suit-based progression, 12-player open world. Here's the pitch."
+  },
+  {
+    "slug": "lone-ferret-reflection",
+    "title": "Lone Ferret's Rescue: from jam submission to something we're actually proud of",
+    "date": "2025-08-01",
+    "tag": "Reflection",
+    "excerpt": "We didn't expect much from a five-day jam game. Then people started playing it."
+  }
+]

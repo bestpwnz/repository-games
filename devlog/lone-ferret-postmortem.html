@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Hacksaw Ridge taught us about game design &mdash; Repository Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="article.css">
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">REPOSITORY GAMES</a>
+  <ul class="nav-links">
+    <li><a href="../index.html#games">Games</a></li>
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="../index.html#devlog">Devlog</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<article class="article-page">
+  <header class="article-header">
+    <a href="../index.html#devlog" class="article-back">&larr; Back to devlog</a>
+    <div class="article-meta">
+      <span class="devlog-date">Aug 05, 2025</span>
+      <span class="devlog-tag">Postmortem</span>
+    </div>
+    <h1 class="article-title">What Hacksaw Ridge taught us about game design &mdash; making Lone Ferret's Rescue</h1>
+  </header>
+
+  <div class="article-body">
+
+    <p>Lone Ferret's Rescue started with a single question: what if the most interesting part of Hacksaw Ridge was a game mechanic?</p>
+
+    <p>If you haven't seen the film &mdash; Desmond Doss was a US Army medic and pacifist who refused to carry a weapon. When his unit retreated from Hacksaw Ridge during the Battle of Okinawa, he stayed behind alone in no man's land and rescued 75 injured soldiers, one by one, lowering them down the ridge by rope. The famous line is: <em>"Please Lord, help me get one more."</em></p>
+
+    <p>That loop &mdash; find one, carry one back, return for another &mdash; felt like a game to us the moment we heard it. The constraint of one at a time isn't a limitation; it's the whole point. You're always leaving people behind. You're always choosing.</p>
+
+    <h2>The setup</h2>
+
+    <p>We had five days: July 26 to 31, 2025. We built it in Construct 3 with minor JavaScript additions. The setting shifted from WWII to an anthropomorphic forest world &mdash; a lone ferret medic, ratfolk as the occupying force, a canoe as your only vehicle in and out. The moral core stayed the same.</p>
+
+    <p>Each level, you arrive by canoe, navigate through ratfolk-occupied terrain without any combat abilities, find several wounded ferrets, and carry exactly one back. The others stay. The game doesn't punish you for it &mdash; it just makes you feel it.</p>
+
+    <h2>Building the stealth system</h2>
+
+    <p>Day one was mostly scaffolding and sprite setup. We pulled ferret and ratfolk sprites from itch.io, dropped in a tileset, and got basic movement running.</p>
+
+    <p>Day two is where the stealth came together. We built two enemy archetypes:</p>
+
+    <p><strong>Teal ratfolk</strong> follow L-shaped patrol paths and freeze to perform an attack animation if you get too close &mdash; essentially a "caught" state with a flashlight. <strong>Red ratfolk</strong> chase the player on aggro range and return to their original position once you're far enough away.</p>
+
+    <p>Instead of a health bar, players have a detection bar. Taking damage from enemies drains it. Hit zero and your character does a dig animation, text pops up, and you're moved to the next layout. The framing matters &mdash; it's not that you died, it's that you were found. You have to leave.</p>
+
+    <p>We also added shadows under the player and enemies, and a camera glide so the camera has a bit of weight and chases the player with some delay. Small things, but they make the world feel less flat.</p>
+
+    <h2>The tricky bits</h2>
+
+    <p>Day three introduced a Kobold enemy with randomized movement, which added unpredictability to patrol patterns. We also ran into a bug where the detection bar would decrease when the player was behind a wall but still technically inside an enemy's field of view. That took a while to fix &mdash; we had to adjust how FOV raycasting interacts with wall colliders so enemies correctly lose sight behind obstacles.</p>
+
+    <p>Carrying ferrets was its own problem. Pinning an allied ferret to the player while maintaining correct collision detection, proximity prompts, and animation states took most of day four. We added pop-up text above injured ferrets ("Press C to Carry") that only appears when the player is within range, which helped with readability.</p>
+
+    <p>There was also a bug where enemies would run their idle-facing timer while chasing instead of keeping their facing direction locked. Fixed that on day three &mdash; wanted enemies to feel focused and deliberate, not jittery.</p>
+
+    <h2>Day five and shipping</h2>
+
+    <p>The last day was polish and debugging. We added transition screens between levels, victory messages, and a pause/options menu on ESC. A lot of edge cases got squashed. We shipped on July 31.</p>
+
+    <p>The hardest design problem across the whole jam wasn't the AI or the stealth &mdash; it was making each wounded ferret feel like a genuine choice. Each one has slightly different movement traits that affect how hard the return trip is. You're not just picking the closest one. You're making a calculation, and then living with what you left behind.</p>
+
+    <p>That's the game. You can play it on <a href="https://bestpwnz.itch.io/lone-ferret-rescue" target="_blank" rel="noopener">itch.io</a>.</p>
+
+  </div>
+</article>
+
+<footer id="contact">
+  <div class="footer-logo">&gt; REPOSITORY GAMES_</div>
+  <ul class="footer-links">
+    <li><a href="#">Steam</a></li>
+    <li><a href="https://bestpwnz.itch.io/lone-ferret-rescue" target="_blank" rel="noopener">itch.io</a></li>
+    <li><a href="#">Twitter / X</a></li>
+    <li><a href="#">GitHub</a></li>
+    <li><a href="mailto:contact.repositorygames@gmail.com">contact.repositorygames@gmail.com</a></li>
+  </ul>
+  <p class="footer-copy">&copy; 2026 Repository Games. All 

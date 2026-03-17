@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuperSuits: designing a progression system &mdash; Repository Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="article.css">
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo">REPOSITORY GAMES</a>
+  <ul class="nav-links">
+    <li><a href="../index.html#games">Games</a></li>
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="../index.html#devlog">Devlog</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<article class="article-page">
+  <header class="article-header">
+    <a href="../index.html#devlog" class="article-back">&larr; Back to devlog</a>
+    <div class="article-meta">
+      <span class="devlog-date">Aug 12, 2025</span>
+      <span class="devlog-tag">Design</span>
+    </div>
+    <h1 class="article-title">SuperSuits: designing a progression system where every suit changes how you play</h1>
+  </header>
+
+  <div class="article-body">
+
+    <p>SuperSuits is our most ambitious project by a significant margin. It's a superhero MMO-lite on Roblox &mdash; shared open world, 12-player instances, fast-paced PvE, seasonal live service. Here's where our design heads are at after the first planning phase.</p>
+
+    <h2>The core idea</h2>
+
+    <p>The game's hook is simple: every suit you unlock changes how you play. We're not building a character class system. We're building a wardrobe. Suits are the content.</p>
+
+    <p>Each suit has three components: one active ability, one passive bonus, and a movement modifier where applicable. A suit built around speed should actually move differently. A tank suit should feel heavier and more deliberate. The suits aren't just cosmetic unlocks with stat bumps &mdash; they're playstyle shifts.</p>
+
+    <p>The launch set will have 3&ndash;4 suits. Seasonal updates add new ones. The progression loop is similar to what Blox Fruits does with its fruit system, but mapped onto a superhero fantasy closer to DC Universe Online &mdash; you start as a nobody, suits make you powerful, mastering them makes you something else.</p>
+
+    <h2>The world</h2>
+
+    <p>The setting is a near-future minimalist city with bright, colorful, vibrant art. Accessible lore &mdash; nothing dense, nothing that requires reading a wiki. Special combat suits exist in this world, and ordinary people who get them become extraordinary. That's the whole premise. Players rise from rookie hero to elite protector by unlocking and mastering suits.</p>
+
+    <p>The world is a shared open world with 12-player instances. Dynamic city events spawn across the map &mdash; crimes, invasions, special encounters. The city reacts. You respond. Events are the primary content loop outside of the progression system.</p>
+
+    <p>Camera is third-person. PvE is the focus &mdash; enemy NPCs and boss encounters. PvP is TBD, somewhere between arena mode and open world, still deciding.</p>
+
+    <h2>Phase 1: the MVP</h2>
+
+    <p>We're building toward a core playable prototype first. One district. 3&ndash;5 enemy spawn points. A mini-boss. Basic enemy AI that chases and attacks. One event spawn location.</p>
+
+    <p>On the player side: movement (walk, sprint, slide), a jump system tuned for a long-jump feel, ability inputs, cooldowns, health, death and respawn. The suit system in its minimal form &mdash; equip one suit at a time, switch between them, a modular data structure that makes adding new suits straightforward.</p>
+
+    <p>Rewards and progression: XP, levels, currency, suit unlocks, reward popup UI. The full UI pass comes later &mdash; for the prototype we need health bar, cooldown indicators, suit selection, level, and currency display. Nothing more.</p>
+
+    <h2>What we're figuring out</h2>
+
+    <p>The hardest open question is monetization. Free-to-play with Robux microtransactions is the direction, but we want to avoid the trap of selling power. The suits are the game &mdash; if players feel like they have to buy their way to the good ones, the whole loop breaks. We're thinking cosmetic variants and seasonal passes rather than gating core suits behind purchases, but nothing is locked in.</p>
+
+    <p>PvP is the other open question. Arena mode feels safer &mdash; contained, balanced, opt-in. Open world PvP in a suit-based game risks becoming whoever-bought-the-best-suit-wins. We're watching how other Roblox MMO-lites handle it before committing.</p>
+
+    <p>More updates as Phase 1 comes together.</p>
+
+  </div>
+</article>
+
+<footer id="contact">
+  <div class="footer-logo">&gt; REPOSITORY GAMES_</div>
+  <ul class="footer-links">
+    <li><a href="#">Steam</a></li>
+    <li><a href="https://bestpwnz.itch.io/lone-ferret-rescue" target="_blank" rel="noopener">itch.io</a></li>
+    <li><a href="#">Twitter / X</a></li>
+    <li><a href="#">GitHub</a></li>
+    <li><a href="mailto:contact.repositorygames@gmail.com">contact.repositorygames@gmail.com</a></li>
+  </ul>
+  <p class="footer-copy">&copy; 2026 Repository Games. All 

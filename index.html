@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repository Games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a href="#hero" class="nav-logo">REPOSITORY GAMES</a>
+  <ul class="nav-links">
+    <li><a href="#games">Games</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#devlog">Devlog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-inner">
+    <p class="hero-tag">indie game studio</p>
+    <h1>Games built<br>from the <span class="accent">ground up</span></h1>
+    <p class="hero-sub">We're a two-person team that makes thoughtful games. Stuff worth playing.</p>
+    <div class="hero-ctas">
+      <a href="#games" class="btn-primary">Our Games</a>
+      <a href="#about" class="btn-ghost">Who We Are</a>
+    </div>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><span>2</span><p>Games Released</p></div>
+      <div class="hero-stat"><span>1</span><p>In Development</p></div>
+      <div class="hero-stat"><span>2</span><p>People on the Team</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="games">
+  <div class="reveal">
+    <p class="section-label">Games</p>
+    <h2>What we've shipped</h2>
+    <p class="section-desc">Each project is a self-contained thing. Done when it's done.</p>
+  </div>
+  <div class="games-grid reveal">
+
+    <div class="game-card">
+      <div class="game-thumb game-thumb-1">
+        <div class="game-thumb-inner">~~</div>
+      </div>
+      <span class="game-tag">Stealth / Casual &middot; Game Jam &middot; 5 Days (Jul 26&ndash;31, 2025)</span>
+      <p class="game-title">Lone Ferret's Rescue</p>
+      <p class="game-desc">You're the last surviving ferret medic behind enemy lines. No weapons, one seat on your canoe. Sneak past ratfolk patrols and choose which injured ferrets to carry out. Not everyone makes it. Inspired by the true WWII story of Desmond Doss.</p>
+      <a href="https://bestpwnz.itch.io/lone-ferret-rescue" class="game-link" target="_blank" rel="noopener">Play on itch.io</a>
+    </div>
+
+    <div class="game-card">
+      <div class="game-thumb game-thumb-2">
+        <div class="game-thumb-inner">//</div>
+      </div>
+      <span class="game-tag">Roguelike / Strategy</span>
+      <p class="game-title">Branching Factor</p>
+      <p class="game-desc">A turn-based tactics game played entirely on a decision tree. Every action forks the timeline. Surviving means thinking three branches ahead.</p>
+      <a href="#" class="game-link">View on Steam</a>
+    </div>
+
+    <div class="game-card">
+      <div class="game-thumb game-thumb-3">
+        <div class="game-thumb-inner">**</div>
+      </div>
+      <span class="game-tag">MMO-Lite &middot; ARPG &middot; Open World &middot; Roblox</span>
+      <p class="game-title">SuperSuits</p>
+      <p class="game-desc">A superhero MMO-lite on Roblox set in a near-future city. Unlock suits to gain new powers, fight through dynamic city events with up to 12 players, and rise from rookie hero to elite protector. Bright, vibrant, built to be picked up in minutes.</p>
+      <a href="#" class="game-link">In Development</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p class="section-label">About</p>
+      <h2>Two people,<br>one shared drive.</h2>
+      <p>Repository Games started when two developers decided they were tired of working on other people's games. We pooled some savings, picked a name, and shipped our first game jam entry.</p>
+      <p>We care about craft. We're not trying to build a studio empire, just a place that makes interesting things and pays us enough to keep doing it.</p>
+      <p>We handle everything ourselves: code, art, design, audio, and the inevitable 2am bug fixes.</p>
+      <a href="mailto:contact.repositorygames@gmail.com" class="btn-ghost" style="margin-top: 1rem; font-size: 0.75rem;">Say hello</a>
+    </div>
+    <div class="terminal-block reveal" style="transition-delay: 0.15s;">
+      <div class="terminal-header">
+        <div class="dot dot-r"></div><div class="dot dot-y"></div><div class="dot dot-g"></div>
+      </div>
+      <div class="line"><span class="prompt">$</span><span class="cmd">cat team.txt</span></div>
+      <div class="out">2 developers, fully indie</div>
+      <div class="out">Code, art, design, audio --</div>
+      <div class="out">all of it, just the two of us</div>
+      <br>
+      <div class="line"><span class="prompt">$</span><span class="cmd">cat stack.txt</span></div>
+      <div class="out">Construct, Roblox Studio, custom three.js</div>
+      <div class="out">Aseprite, Blender, Reaper</div>
+      <div class="out">Git + way too many branches</div>
+      <br>
+      <div class="line"><span class="prompt">$</span><span class="cmd">cat status.txt</span></div>
+      <div class="out">Currently: heads down on SuperSuits</div>
+      <div class="out">Open to: press, collabs, port reqs</div>
+      <div class="out">Not open to: VC funding</div>
+      <br>
+      <div class="line"><span class="prompt">$</span><span class="cmd"><span style="animation: blink 1.2s step-end infinite; color: var(--accent);">_</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="devlog">
+  <div class="reveal">
+    <p class="section-label">Devlog</p>
+    <h2>Recent updates.</h2>
+    <p class="section-desc">Notes from development. Infrequent but real. No newsletter, no algorithm, just posts when we have something worth saying.</p>
+  </div>
+  <div class="devlog-list reveal" id="devlog-list">
+    <p style="color: var(--muted); font-family: var(--mono); font-size: 0.8rem;">Loading...</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-logo">&gt; REPOSITORY GAMES_</div>
+  <ul class="footer-links">
+    <li><a href="#">Steam</a></li>
+    <li><a href="https://bestpwnz.itch.io/lone-ferret-rescue" target="_blank" rel="noopener">itch.io</a></li>
+    <li><a href="#">Twitter / X</a></li>
+    <li><a href="#">GitHub</a></li>
+    <li><a href="mailto:contact.repositorygames@gmail.com">contact.repositorygames@gmail.com</a></li>
+  </ul>
+  <p class="footer-copy">&copy; 2026 Repository Games. All rights reserved.</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  document.body.classList.add('js-loaded');
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+  reveals.forEach(function(el) { observer.observe(el); });
+
+  // Load devlog from articles.json
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+  function formatDate(dateStr) {
+    const [y, m, d] = dateStr.split('-');
+    return MONTHS[parseInt(m, 10) - 1] + ' ' + parseInt(d, 10) + ', ' + y;
+  }
+
+  fetch('articles.json')
+    .then(function(r) { return r.json(); })
+    .then(function(articles) {
+      // Sort newest first
+      articles.sort(function(a, b) { return b.date.localeCompare(a.date); });
+
+      const list = document.getElementById('devlog-list');
+      list.innerHTML = articles.map(function(a) {
+        return '<a href="devlog/' + a.slug + '.html" class="devlog-item">'
+          + '<span class="devlog-date">' + formatDate(a.date) + '</span>'
+          + '<span class="devlog-title">' + a.title + '</span>'
+          + '<span class="devlog-tag">' + a.tag + '</span>'
+          + '</a>';
+      }).join('');
+    })
+    .catch(function() {
+      document.getElementById('devlog-list').innerHTML =
+        '<p style="color:var(--muted);font-family:var(--mono);font-size:0.8rem;">Could not load articles. Make sure articles.json is in the same folder.</p>';
+    });
+</script>
+
+</body>
+</html>
